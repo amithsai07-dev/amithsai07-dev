@@ -1,16 +1,35 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Hi,%20I'm%20Amith&fontSize=50&fontColor=ffffff" />
+</p>
 
-<!--
-**amithsai07-dev/amithsai07-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&width=600&lines=BCA+Student;AI/ML+Enthusiast;Learning+Quant+Finance+%26+Algo+Trading" />
+</p>
 
-Here are some ideas to get you started:
+## 🚀 About me
+- 🎓 BCA student at CMR University, Bangalore
+- 🔭 Building projects in AI/ML and trading systems
+- 🌱 Currently learning: Data Structures in C, quantitative finance
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech stack
+<p>
+  <img src="https://skillicons.dev/icons?i=py,c,js,git,github,sqlite,vscode" />
+</p>
+
+## 📊 GitHub stats
+<p>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=amithsai07-dev&show_icons=true&theme=tokyonight" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amithsai07-dev&layout=compact&theme=tokyonight" />
+</p>
+
+## 🔥 Contribution streak
+<p>
+  <img src="https://streak-stats.demolab.com?user=amithsai07-dev&theme=tokyonight" />
+</p>
+
+## 🏷️ Badges
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+
+## 🐍 Contribution snake
+![snake](https://raw.githubusercontent.com/amithsai07-dev/amithsai07-dev/output/github-snake.svg)
